@@ -10,4 +10,5 @@
 ```
 sh installjava
 ```
+This community is awesome
 
